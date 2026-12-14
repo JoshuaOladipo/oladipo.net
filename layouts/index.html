@@ -14,12 +14,8 @@
 <section class="home-section" aria-labelledby="recent-writing"><div class="section-heading"><h2 id="recent-writing">Recent writing</h2><a href="{{ "/blog/" | relURL }}">All writing</a></div>
   {{ $posts := where site.RegularPages "Section" "blog" }}
   {{ if $posts }}
-    {{ $pinned := where $posts "Params.pinned" true }}
-    {{ $otherPosts := where $posts "Params.pinned" "ne" true }}
-    {{ $remaining := sub 3 (len $pinned) }}
     <div class="card-grid">
-      {{ range first 3 $pinned.ByDate.Reverse }}{{ partial "card.html" . }}{{ end }}
-      {{ if gt $remaining 0 }}{{ range first $remaining $otherPosts.ByDate.Reverse }}{{ partial "card.html" . }}{{ end }}{{ end }}
+      {{ range first 3 $posts.ByDate.Reverse }}{{ partial "card.html" . }}{{ end }}
     </div>
   {{ else }}<p class="empty-state">New writing will appear here.</p>{{ end }}
 </section>
