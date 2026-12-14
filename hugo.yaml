@@ -15,10 +15,19 @@ outputs:
 params:
   description: "The personal website, writing, and projects of Joshua Oladipo."
   author: Joshua Oladipo
-  introduction: "Welcome. This is where I share my writing and projects."
+  introduction: "AI engineer, researcher and product developer turning ideas into practical AI tools."
   profileImage: images/oladipo-2.jpeg
   profileImageAlt: "Portrait of Joshua Oladipo"
-  social: []
+  social:
+    - name: LinkedIn
+      url: https://www.linkedin.com/in/joshua-oladipo-ai/
+      icon: linkedin
+    - name: GitHub
+      url: https://github.com/JoshuaOladipo
+      icon: github
+    - name: Email
+      url: mailto:Joshua@Oladipo.net
+      icon: email
 menus:
   main:
     - name: Home

@@ -5,7 +5,9 @@
     <h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
   </header>
   <div class="prose">{{ .Content }}</div>
+  {{ if and .Params.showContactLinks site.Params.social }}
+  <nav class="contact-links" aria-label="Contact links"><h2>Connect</h2><ul>{{ range site.Params.social }}<li><a href="{{ .url }}">{{ partial "social-icon.html" .icon }}<span>{{ .name }}</span></a></li>{{ end }}</ul></nav>
+  {{ end }}
   {{ with .Params.tags }}<footer class="tags" aria-label="Tags">{{ range . }}<a href="{{ (printf "/tags/%s/" (. | urlize)) | relURL }}">#{{ . }}</a>{{ end }}</footer>{{ end }}
 </article>
 {{ end }}
-
