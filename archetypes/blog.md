@@ -5,6 +5,7 @@ date: {{ .Date }}
 draft: true
 description: ""
 pinned: false
+categories: []
 tags: []
 ---
 

@@ -34,7 +34,7 @@ Create a project:
 hugo new content projects/my-project.md
 ```
 
-Edit the generated Markdown, fill in its front matter, and set `draft: false` when it is ready. Set a post's `pinned` field to `true` to place it before unpinned posts on the Writing page; homepage writing remains ordered by date. Project front matter supports `featured`, `projectURL`, `repositoryURL`, `image`, and `imageAlt`. Do not publish unverified biography, credentials, testimonials, projects, or sample WordPress copy.
+Edit the generated Markdown, fill in its front matter, and set `draft: false` when it is ready. Add one or more values to `categories` to show linked categories on article cards and pages. Set a post's `pinned` field to `true` to place it before unpinned posts on the Writing page; homepage writing remains ordered by date. Project front matter supports `featured`, `projectURL`, `repositoryURL`, `image`, and `imageAlt`. Do not publish unverified biography, credentials, testimonials, projects, or sample WordPress copy.
 
 Site navigation, introduction, social links, metadata, and the profile image are configured in `hugo.yaml`. Add verified social links to `params.social` and render them where desired.
 

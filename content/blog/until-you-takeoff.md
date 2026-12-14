@@ -4,6 +4,7 @@ subtitle: "tldr keep going"
 date: 2026-12-14
 draft: false
 pinned: true
+categories: ["misc"]
 ---
 
 There will be mornings  

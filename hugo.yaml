@@ -7,6 +7,7 @@ enableGitInfo: false
 pagination:
   pagerSize: 8
 taxonomies:
+  category: categories
   tag: tags
 outputs:
   home: [HTML, RSS]
@@ -50,4 +51,3 @@ markup:
     noClasses: false
 minify:
   minifyOutput: true
-
