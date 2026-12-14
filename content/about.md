@@ -1,6 +1,5 @@
 ---
 title: About
-description: About Joshua Oladipo and how to get in touch.
 showContactLinks: true
 ---
 

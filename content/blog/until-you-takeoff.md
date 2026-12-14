@@ -1,7 +1,9 @@
 ---
 title: "Until you takeoff"
+subtitle: "tldr keep going"
 date: 2026-12-14
 draft: false
+pinned: true
 ---
 
 There will be mornings  
