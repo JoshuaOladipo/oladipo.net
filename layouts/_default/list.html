@@ -1,5 +1,5 @@
 {{ define "main" }}
-<header class="page-header"><p class="eyebrow">{{ if eq .Section "blog" }}Journal{{ else }}Collection{{ end }}</p><h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}</header>
+<header class="page-header">{{ if ne .Section "projects" }}<p class="eyebrow">{{ if eq .Section "blog" }}Journal{{ else }}Collection{{ end }}</p>{{ end }}<h1>{{ .Title }}</h1>{{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}</header>
 {{ $pages := .RegularPages.ByDate.Reverse }}
 {{ if eq .Section "blog" }}
   {{ $pinned := where .RegularPages "Params.pinned" true }}
