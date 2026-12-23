@@ -4,6 +4,6 @@
     {{ if eq .Section "blog" }}{{ with .GetTerms "categories" }}<div class="categories" aria-label="Categories">{{ range . }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</div>{{ end }}{{ end }}
   </div>
   <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-  {{ with .Params.subtitle }}<p class="card-subtitle">{{ . }}</p>{{ end }}
+  {{ with .Params.subtitle }}<p class="card-subtitle">{{ if $.Params.italicSubtitle }}<em>{{ . }}</em>{{ else }}{{ . }}{{ end }}</p>{{ end }}
   {{ with .Description }}<p>{{ . }}</p>{{ end }}
 </article>

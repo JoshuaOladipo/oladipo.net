@@ -3,7 +3,7 @@
   <header class="page-header">
     {{ if eq .Section "blog" }}<div class="article-meta-row"><p class="eyebrow"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>{{ with .GetTerms "categories" }}<div class="categories" aria-label="Categories">{{ range . }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}</div>{{ end }}</div>{{ end }}
     <h1>{{ .Title }}</h1>
-    {{ with .Params.subtitle }}<p class="subtitle">{{ . }}</p>{{ end }}
+    {{ with .Params.subtitle }}<p class="subtitle">{{ if $.Params.italicSubtitle }}<em>{{ . }}</em>{{ else }}{{ . }}{{ end }}</p>{{ end }}
     {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
   </header>
   <div class="prose">{{ .Content }}</div>
