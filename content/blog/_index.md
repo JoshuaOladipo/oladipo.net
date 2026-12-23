@@ -1,5 +1,5 @@
 ---
 title: Writing
-description: Notes and articles by Joshua Oladipo.
+description: Here are some thoughts I have on various topics.
 ---
 

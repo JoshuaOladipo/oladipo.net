@@ -14,9 +14,9 @@ It contends that, in order to successfully deliver a project, trade-offs have to
 * Fast + Low Cost \= Low Quality
 * Low Cost + High Quality \= Longer Delivery Time
 
-I would argue that, in the age of LLMs, there is a fundamental change in the nature of this triangle.
+I would argue that, in the age of LLMs, there is a fundamental change in the nature of the triangle.
 
-A major reason for the need for trade-offs was the considerable variability in cost and time to completion, owing to differences in available skills and resources. However, with LLMs, what we have is essentially a cap on the cost and time required to produce knowledge artifacts. In other words, the cost and time required to produce any knowledge artifact can be estimated at the beginning of a project.
+A major reason for the need for trade-offs was the considerable variability in cost and time to completion, owing to differences in available skills and resources. However, with LLMs, what we have is essentially a cap on the cost and time required to produce knowledge artifacts. In other words, the cost and time required to produce any knowledge artifact can now be accurately estimated (somewhat) at the beginning of a project.
 
 Hence, the only real factor to consider when planning a project is the quality of the outputs (and this is only due to the current limitations of LLMs; as LLMs improve, this will become less of an issue).
 
@@ -34,7 +34,7 @@ When viewed in this light, the rise of vibe coding and headlines like the follow
 > [‘It was like magic’: How 4 people with no coding background used AI to build apps](https://www.businessinsider.com/non-technical-people-vibecoding-lessons-ai-apps-2025-9)
 > — *Business Insider, September 2025*
 
-What this means for knowledge workers (individual contributors) is that they need to shift their attention away from the technical details and implementation of projects and towards thinking like managers. (As someone who has always preferred the technical stuff, this is quite the shift for me.)
+What this means for knowledge workers (individual contributors) is that they need to shift their attention away from the technical details and implementation of projects and towards thinking like managers - as someone who has always preferred the technical stuff, this is quite the shift for me.
 
 The focus should be on taking the fastest path to first value; and if you've been watching the state of things, you know that can be pretty fast.
 
@@ -44,7 +44,7 @@ What this means is that the value of a software developer (and most other knowle
 
 It could be argued that it has always been this way. However, in the past, owing to the sheer amount of tedious work that needed to be done, there was value in being a technical individual contributor. I don't think we live in that world anymore.
 
-Essentially, the bulk of artifacts we create in pursuit of our goals may now be considered low value (exemptions for original data, mathematical proofs etc). Their production is expected, and all information artifacts are now commodities. The only measure of value is the final result.
+Essentially, the bulk of artifacts we create in pursuit of our goals may now be considered low value (exemptions for original data, mathematical proofs etc). Their production is expected, and most information artifacts are now commodities. The only measure of value is the final result.
 
 In the short term, this is likely going to lead to the restructuring and shrinkage of the labour market.
 
@@ -67,7 +67,7 @@ Knowledge workers will increasingly have to direct their attention towards these
 > The Industrial Revolution gave human beings access to extraordinary amounts of mechanical power.
 >
 > The digital revolution gave us access to extraordinary amounts of computational power.
-
+>
 > The internet gave us access to extraordinary amounts of information and the means to distribute it globally.
 >
 > The AI revolution is giving us access to extraordinary amounts of intellectual labour.
